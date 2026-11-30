@@ -266,7 +266,7 @@ footer { background: #061f38; color: #d4e5ed; padding: 28px 0; }
   .footer-inner span { width: 100%; order: 3; }
 
   .hero-grid { padding: 28px 0 40px; gap: 6px; }
-  .eyebrow { margin-bottom: 18px; }
+  .eyebrow { margin-bottom: 18px; margin-top: 18px;}
   .small-title { margin-bottom: 8px; }
   .hero h1 { font-size: clamp(4.2rem, 20vw, 5.8rem); }
   .concert-label { margin: 18px 0 14px; }
